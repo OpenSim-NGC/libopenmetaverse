@@ -11,7 +11,7 @@
     <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="log4net" Version="3.5.0" />    <PackageReference Include="MessagePack" Version="3.1.12" />
+    <PackageReference Include="log4net" Version="3.6.0" />    <PackageReference Include="MessagePack" Version="3.1.12" />
     <PackageReference Include="CoreJ2K" Version="2.4.1.108" />
     <PackageReference Include="CoreJ2K.Skia" Version="2.4.1.108" />
     <PackageReference Include="SkiaSharp" Version="4.153.1" />
